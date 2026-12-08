@@ -13,6 +13,11 @@ const nextConfig: NextConfig = {
     },
   },
   images: {
+    // Serve photos straight from Vercel Blob instead of through Vercel's
+    // image optimizer. The optimizer's quota ran out (402
+    // OPTIMIZED_IMAGE_REQUEST_PAYMENT_REQUIRED), which left new product
+    // photos blank on the site.
+    unoptimized: true,
     remotePatterns: [
       // Seed/demo data only — swap for your real product-photo host
       // (e.g. Cloudinary or Cloudflare R2) once real assets are in place.
